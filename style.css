@@ -322,3 +322,383 @@ body.dark-mode .contact-info-box a {
 .video-card h3 {
     margin-top: 12px;
 }
+
+/* =========================
+   NEW HOME PAGE DESIGN
+========================= */
+
+.home-hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 8% 150px;
+    background:
+        url("images/village.png") center/cover no-repeat;
+    overflow: hidden;
+}
+
+.home-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(8, 48, 29, 0.92),
+        rgba(15, 75, 43, 0.70),
+        rgba(15, 75, 43, 0.15)
+    );
+}
+
+.home-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    color: white;
+}
+
+.home-tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.home-tag i {
+    color: #a8e6b5;
+    margin-right: 7px;
+}
+
+.home-content h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.home-content h1 span {
+    display: block;
+    color: #a8e6b5;
+}
+
+.home-description {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 570px;
+    color: #f0f5f0;
+    margin-bottom: 30px;
+}
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.home-btn {
+    padding: 14px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #a8e6b5;
+    color: #145c35;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    border: 2px solid white;
+    color: white;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #176b45;
+}
+
+.home-location {
+    margin-top: 28px;
+    color: white;
+    font-size: 14px;
+}
+
+.home-location i {
+    color: #a8e6b5;
+    margin-right: 8px;
+}
+
+/* HOME INFORMATION CARDS */
+
+.home-info {
+    position: absolute;
+    z-index: 3;
+    bottom: 0;
+    left: 8%;
+    right: 8%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background: white;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -5px 25px rgba(0,0,0,0.12);
+}
+
+.home-info-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 25px;
+}
+
+.home-info-card i {
+    font-size: 30px;
+    color: #176b45;
+}
+
+.home-info-card h3 {
+    color: #176b45;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.home-info-card p {
+    color: #666;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .home-hero {
+        min-height: 680px;
+        padding: 65px 6% 260px;
+        background-position: center;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-description {
+        font-size: 15px;
+    }
+
+    .home-info {
+        left: 5%;
+        right: 5%;
+        grid-template-columns: 1fr;
+    }
+
+    .home-info-card {
+        padding: 12px 20px;
+        gap: 15px;
+    }
+
+    .home-info-card i {
+        font-size: 23px;
+    }
+
+    .home-info-card h3 {
+        font-size: 15px;
+    }
+
+    .home-info-card p {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .home-content h1 {
+        font-size: 32px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+    }
+
+    .home-btn {
+        text-align: center;
+    }
+}
+
+/* =========================
+   GREEN & WHITE HEADER
+========================= */
+
+.top-bar {
+    background: #176B45;
+    color: white;
+    padding: 12px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.officials-photos {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.official-photo {
+    width: 58px;
+    height: 58px;
+    border: 3px solid white;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.official-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.top-contact {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-weight: 600;
+}
+
+.top-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.top-actions button {
+    background: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.top-actions button:hover {
+    background: white;
+    color: #176B45;
+}
+
+/* MAIN HEADER */
+
+.header {
+    background: #ffffff;
+    padding: 25px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.logo img {
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #E8F5E9;
+}
+
+.panchayat-name h1 {
+    color: #176B45;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.panchayat-name p {
+    color: #647067;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.panchayat-name span {
+    color: #176B45;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.government-logo {
+    background: #E8F5E9;
+    color: #176B45;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 768px) {
+
+    .top-bar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .officials-photos {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .official-photo {
+        width: 42px;
+        height: 42px;
+    }
+
+    .top-contact {
+        flex-direction: column;
+        gap: 8px;
+        font-size: 13px;
+    }
+
+    .header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .header-left {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .logo img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .panchayat-name h1 {
+        font-size: 23px;
+    }
+
+    .panchayat-name p {
+        font-size: 14px;
+    }
+
+    .government-logo {
+        width: 55px;
+        height: 55px;
+    }
+}
