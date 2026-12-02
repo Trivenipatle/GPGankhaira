@@ -292,3 +292,33 @@ body.dark-mode .contact-info-box a {
     font-size: 18px;
     margin-right: 6px;
 }
+
+/* VILLAGE VIDEOS SECTION */
+
+.videos-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.videos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.video-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.video-card video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.video-card h3 {
+    margin-top: 12px;
+}
